@@ -33,7 +33,7 @@
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font: 400 15px/1.65 var(--sans);
+      font: 400 15px/1.55 var(--sans);
     }
     button, input { font: inherit; }
     button { cursor: pointer; }
@@ -67,27 +67,27 @@
       color: white; background:
         radial-gradient(ellipse at 85% 12%, rgb(169 99 62 / 24%), transparent 35%),
         linear-gradient(125deg, #142634 0%, #1b3444 65%, #243d4a 100%);
-      padding: 72px 0 100px;
+      padding: 48px 0 72px;
     }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(320px, .85fr); gap: 64px; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(320px, .85fr); gap: 44px; align-items: center; }
     .eyebrow { color: #d9a17b; font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
     h1, h2, h3, h4, p { margin-top: 0; }
     h1, .serif { font-family: var(--serif); }
-    h1 { max-width: 720px; margin: 17px 0 18px; font-size: clamp(42px, 6vw, 68px); font-weight: 600; line-height: 1.04; letter-spacing: -.035em; }
-    .hero-copy { max-width: 690px; color: rgb(255 255 255 / 75%); font-size: 16px; }
+    h1 { max-width: 720px; margin: 12px 0 12px; font-size: clamp(40px, 5.2vw, 58px); font-weight: 600; line-height: 1.02; letter-spacing: -.025em; }
+    .hero-copy { max-width: 690px; color: rgb(255 255 255 / 75%); font-size: 15px; line-height: 1.55; }
     .profile-card { display: flex; gap: 20px; align-items: center; padding: 23px; border: 1px solid rgb(255 255 255 / 15%); border-radius: 16px; background: rgb(255 255 255 / 7%); }
     .profile-photo { width: 94px; height: 110px; object-fit: cover; object-position: center top; border-radius: 12px; background: #284354; }
     .profile-card h2 { margin: 5px 0 3px; font: 600 22px/1.2 var(--serif); }
     .profile-card p { margin-bottom: 0; color: rgb(255 255 255 / 72%); font-size: 12px; }
     .profile-meta { margin-top: 13px !important; color: #d9a17b !important; font-size: 11px !important; }
-                    main { padding-bottom: 70px; }
-    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: -43px; position: relative; }
+    main { padding-bottom: 48px; }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: -32px; position: relative; }
     .metric, .card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
-    .metric { padding: 23px 24px; }
+    .metric { padding: 18px 20px; }
     .metric-label { margin-bottom: 7px; color: var(--accent); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .metric-value { margin-bottom: 7px; font: 600 28px/1.2 var(--serif); }
     .metric p { margin: 0; color: var(--muted); font-size: 12px; }
-    .tabs { display: flex; justify-content: center; gap: 5px; flex-wrap: wrap; margin: 33px 0 24px; }
+    .tabs { display: flex; justify-content: center; gap: 5px; flex-wrap: wrap; margin: 24px 0 18px; }
     .tab {
       padding: 10px 16px; border: 1px solid transparent; border-radius: 8px;
       color: var(--muted); background: transparent; font-size: 12px; font-weight: 700;
@@ -96,8 +96,8 @@
     .tab[aria-selected="true"] { color: var(--ink); background: white; border-color: var(--line); box-shadow: 0 3px 12px rgb(23 43 58 / 6%); }
     .panel[hidden] { display: none; }
     .grid-main { display: grid; grid-template-columns: minmax(280px, .82fr) minmax(0, 1.18fr); gap: 20px; align-items: start; }
-    .card { padding: 25px; }
-    .card-heading { padding-bottom: 17px; margin-bottom: 17px; border-bottom: 1px solid var(--line); }
+    .card { padding: 21px; }
+    .card-heading { padding-bottom: 13px; margin-bottom: 13px; border-bottom: 1px solid var(--line); }
     .card-heading .eyebrow { color: var(--accent); }
     .card-heading h2, .card-heading h3 { margin: 3px 0 0; font: 600 25px/1.2 var(--serif); }
     .company-list { display: grid; gap: 7px; }
@@ -173,12 +173,12 @@
       .topbar-inner { min-height: 58px; }
       .brand-role, .print-button { display: none; }
       .top-actions .button { padding: 8px 10px; }
-      .hero { padding: 52px 0 78px; }
+      .hero { padding: 38px 0 58px; }
       .hero-copy { font-size: 14px; }
       .profile-card { align-items: flex-start; padding: 16px; gap: 14px; }
       .profile-photo { width: 76px; height: 90px; }
       .profile-card h2 { font-size: 18px; }
-      .metrics { grid-template-columns: 1fr; gap: 9px; margin-top: -32px; }
+      .metrics { grid-template-columns: 1fr; gap: 9px; margin-top: -24px; }
       .metric { padding: 16px 18px; }
       .metric-value { font-size: 24px; }
       .tabs { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; }
